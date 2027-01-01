@@ -16,7 +16,7 @@ THE SOCIETY is a static HTML application that keeps its existing editorial layou
    ```
 
    Supabase provides `SUPABASE_URL` and `SUPABASE_ANON_KEY` to Edge Functions. `OPENAI_API_KEY` is required for AI Studio; `SUPABASE_SERVICE_ROLE_KEY` is required for account deletion. Both are server-side secrets.
-5. Serve the repository over HTTPS using a static host. Open `The society 1.html`; opening it directly as a `file://` URL is not supported.
+5. To publish on GitHub Pages, merge the setup pull request, then open the repository's **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/(root)`, and save. The site URL is `https://banberrydev.github.io/thesociety/`. The root `index.html` forwards to the existing app page. Opening the HTML directly as a `file://` URL is not supported.
 
 The configured Supabase project is not included in this repository. Replace the placeholder values in `supabase/config.js` before deployment. Until steps 1–3 are complete, the app displays a setup-required sign-in screen and does not store user data in browser local storage.
 
